@@ -7,10 +7,25 @@
     "start": "node app.js"
   },
   "dependencies": {
-    "ws": "^8.14.2",
-    "axios": "^1.13.2"
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "axios": "^1.13.2",
+    "effect": "4.1.4",
+    "pg": "^8.22.0",
+    "ws": "^8.14.2"
   },
   "engines": {
     "node": ">=16"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35"
+  },
+  "overrides": {
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4",
+    "effect": "4.1.4"
   }
 }
