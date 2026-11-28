@@ -1,0 +1,16 @@
+{
+  "name": "node-bot",
+  "version": "1.1.0",
+  "description": "Node.js bot",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "axios": "^1.13.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
